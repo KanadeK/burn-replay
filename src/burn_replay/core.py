@@ -18,7 +18,8 @@ MAX_EVALUATIONS = 400_000
 MAX_SEGMENTS = 10_000
 MAX_WINDOW = 31 * 86400
 TIME = re.compile(
-    r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)", re.ASCII
+    r"\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)",
+    re.ASCII,
 )
 COUNT = re.compile(r"(?:0|[1-9][0-9]{0,14})")
 NAME = re.compile(r"[a-z][a-z0-9_-]{0,63}")
