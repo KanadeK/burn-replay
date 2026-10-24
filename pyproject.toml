@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "burn-replay"
+version = "0.1.0"
+description = "Replay dual-window SLO burn alerts from local event-count buckets."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "KanadeK"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+burn-replay = "burn_replay.cli:main"
+
+[project.urls]
+Repository = "https://github.com/KanadeK/burn-replay"
+Issues = "https://github.com/KanadeK/burn-replay/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S311", "S603", "S607"]
+
+[tool.coverage.run]
+branch = true
+source = ["burn_replay"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 85

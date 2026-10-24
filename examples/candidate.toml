@@ -1,0 +1,10 @@
+version = 1
+objective = "0.99"
+step_seconds = 60
+
+[[rules]]
+name = "page"
+long_seconds = 240
+short_seconds = 120
+burn_rate = "5"
+for_seconds = 120
