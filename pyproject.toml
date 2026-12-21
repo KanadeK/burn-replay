@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Replay dual-window SLO burn alerts from local event-count buckets."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = { file = "LICENSE" }
 license-files = ["LICENSE"]
 authors = [{name = "KanadeK"}]
 dependencies = []
